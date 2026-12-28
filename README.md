@@ -88,13 +88,6 @@ Affiliated with Bihar Engineering University (BEU)
 - 📸 **Instagram:** https://www.instagram.com/aryanpandeyyy/
 - 𝕏 **X (Twitter):** https://x.com/aryanpandeyyyy
 
----
-
-## 📊 GitHub Statistics
-
-![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aryankpandey&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryankpandey&layout=compact&theme=default)
 
 ---
 
