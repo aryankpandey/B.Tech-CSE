@@ -12,10 +12,6 @@ This repository contains academic materials related to my B.Tech Computer Scienc
 
 ### What's Inside?
 
-- **Assignments** – Subject-wise college assignments and submissions.
-- **Practical Files** – Lab work, experiments, and practical records.
-- **Projects** – Academic projects and implementations.
-- **Notes** – Study materials and revision resources.
 - **Presentations** – Academic presentations and seminar materials.
 - **Other Resources** – Additional college-related documents.
 
