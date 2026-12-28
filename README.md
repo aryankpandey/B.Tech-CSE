@@ -4,10 +4,10 @@
 
 **Author: Aryan K Pandey | B.Tech CSE (2024–2028) | Netaji Subhas Institute of Technology, Bihta | Bihar Engineering University (BEU)**
 
-![GitHub Repo stars](https://img.shields.io/github/stars/aryankpandey/B.Tech-CSE-Notes?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/aryankpandey/B.Tech-CSE-Notes?style=for-the-badge)
-![GitHub watchers](https://img.shields.io/github/watchers/aryankpandey/B.Tech-CSE-Notes?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/aryankpandey/B.Tech-CSE-Notes?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/aryankpandey/B.Tech-CSE-?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/aryankpandey/B.Tech-CSE-?style=for-the-badge)
+![GitHub watchers](https://img.shields.io/github/watchers/aryankpandey/B.Tech-CSE-?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/aryankpandey/B.Tech-CSE-?style=for-the-badge)
 
 ---
 
